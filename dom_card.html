@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Traversal</title>
+</head>
+<body>
+    <h1>DOM Traversal</h1>
+
+    <div id="card">
+
+        <h2>Original Heading</h2>
+
+        <p>This is the original paragraph.</p>
+
+    </div>
+
+    <script>
+
+        // Select card container
+        let card = document.getElementById("card");
+
+        // Select child elements
+        let heading = card.querySelector("h2");
+        let para = card.querySelector("p");
+
+        // Update heading text
+        heading.innerText = "Welcome to My Card";
+
+        // Update paragraph text
+        para.innerText = "This paragraph is updated using JavaScript.";
+
+        // Change background color
+        card.style.backgroundColor = "lightblue";
+
+        // Add padding
+        card.style.padding = "20px";
+
+    </script>
+</body>
+</html>

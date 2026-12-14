@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generating Random Numbers</title>
+</head>
+<body>
+    
+    <h1>Random Number Generator</h1>
+
+    <script>
+
+        // Generate three random numbers
+        let a = Math.floor(Math.random() * 100) + 1;
+        let b = Math.floor(Math.random() * 100) + 1;
+        let c = Math.floor(Math.random() * 100) + 1;
+
+        // Find maximum and minimum
+        let maximum = Math.max(a, b, c);
+        let minimum = Math.min(a, b, c);
+
+        // Display results
+        document.write("First Number: " + a + "<br>");
+        document.write("Second Number: " + b + "<br>");
+        document.write("Third Number: " + c + "<br><br>");
+
+        document.write("Maximum Number: " + maximum + "<br>");
+        document.write("Minimum Number: " + minimum);
+
+    </script>
+</body>
+</html>

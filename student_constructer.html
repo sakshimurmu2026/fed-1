@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Constructer Function</title>
+</head>
+<body>
+    
+    <h1>Student Details</h1>
+
+    <script>
+
+        // Constructor Function
+        function Student(name, age, marks) {
+            this.name = name;
+            this.age = age;
+            this.marks = marks;
+        }
+
+        // Create student objects
+        const s1 = new Student("Sakshi", 20, 88);
+        const s2 = new Student("Nishh", 19, 85);
+
+        document.write("Name:"+s1.name+"<br>");
+         document.write("Age:"+s1.age+"<br>");
+         document.write("Marks:"+s1.marks+"<br>");
+
+          document.write("Name:"+s2.name+"<br>");
+         document.write("Age:"+s2.age+"<br>");
+         document.write("Marks:"+s2.marks);
+    </script>
+</body>
+</html>

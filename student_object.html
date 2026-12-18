@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Objects and Loops</title>
+</head>
+<body>
+    <h1>Student Details</h1>
+
+    <script>
+
+        // Create student object
+        let student = {
+            name: "Sakshi",
+            marks: [85, 90, 80],
+            total: 0
+        };
+
+        // Calculate total marks
+        for (let i = 0; i < student.marks.length; i++) {
+            document.write("Subject" +(i+1)+":"+student.marks[i]+"<br>"
+            );
+            student.total += student.marks[i];
+        }
+        document.write("Name:"+student.name+ "<br>");
+
+        document.write("Total Marks: " + student.total);
+
+    </script>
+</body>
+</html>
